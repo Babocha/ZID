@@ -1,79 +1,79 @@
-![ZID : ta journée, une chose à la fois, avec Mmi Lhaja](docs/fr/banner.webp)
+![ZID: the Moroccan grandma who organizes your day](docs/en/banner.webp)
 
-<p align="center"><b><a href="../../releases/latest">Télécharger pour Windows</a></b> &nbsp;·&nbsp; <a href="README.en.md">Read this in English</a></p>
+<p align="center"><b><a href="../../releases/latest">Download for Windows</a></b> &nbsp;·&nbsp; <a href="README.fr.md">Lire en français</a></p>
 
-« ZID », c'est « continue, avance » en darija. **Mmi Lhaja** te dit quoi faire maintenant, te le rappelle, et te félicite de vive voix quand tu as fini ta journée. Elle peut être douce, taquine ou stricte. C'est toi qui choisis.
+"ZID" means "keep going" in Darija, Moroccan Arabic. **Mmi Lhaja** tells you what to do now, reminds you, and congratulates you out loud when your day is done. She can be gentle, teasing or strict. You choose.
 
-![L'écran Aujourd'hui, avec Mmi Lhaja](docs/fr/today.webp)
+![The Today screen, with Mmi Lhaja](docs/en/today.webp)
 
-## Ce que ZID fait
+## What ZID does
 
-- **Aujourd'hui** : la prochaine tâche, et rien d'autre à décider.
-- **Planning** : ta semaine, ton calendrier et ta semaine type.
-- **Défis** : un défi pour le mois, avec un objectif final.
-- **Progression** : ta série de jours et tes résultats par catégorie.
-- **Notes** : des post-it à poser sur le bureau, avec rappel.
-- **Arrêt du PC** : éteindre ou mettre en veille à l'heure que tu veux.
+- **Today**: the next task, and nothing else to decide.
+- **Schedule**: your week, your calendar and your typical week.
+- **Challenges**: one challenge for the month, with a final goal.
+- **Progress**: your streak and your results by category.
+- **Notes**: sticky notes for your desktop, with reminders.
+- **PC shutdown**: turn off or sleep at the time you want.
 
-À activer si tu veux :
+Turn these on if you want them:
 
-- **Prières** : horaires selon ta ville, mosquées proches et adhan.
-- **Douaas** : selon le moment de la journée.
-- **Sadaqa et épargne** : donner un peu, et mettre de côté pour tes projets.
-- **Poids** : ta courbe, une fois par semaine.
+- **Prayers**: times for your city, nearby mosques and the adhan.
+- **Duas**: matched to the time of day.
+- **Sadaqa and savings**: give a little, and put money aside for your projects.
+- **Weight**: your curve, once a week.
 
-## Aperçu
+## Screens
 
-| Mode sombre | Planning |
+| Dark mode | Schedule |
 |---|---|
-| ![Mode sombre](docs/fr/dark.webp) | ![Planning](docs/fr/week.webp) |
+| ![Dark mode](docs/en/dark.webp) | ![Schedule](docs/en/week.webp) |
 
-| Progression | Notes |
+| Progress | Notes |
 |---|---|
-| ![Progression](docs/fr/progress.webp) | ![Notes](docs/fr/notes.webp) |
+| ![Progress](docs/en/progress.webp) | ![Notes](docs/en/notes.webp) |
 
-| Prières | Sadaqa et épargne |
+| Prayers | Sadaqa and savings |
 |---|---|
-| ![Prières](docs/fr/prayers.webp) | ![Sadaqa et épargne](docs/fr/giving.webp) |
+| ![Prayers](docs/en/prayers.webp) | ![Sadaqa and savings](docs/en/giving.webp) |
 
-## Installer (Windows 10 et 11)
+## Install (Windows 10 and 11)
 
-1. Va dans [**Releases**](../../releases/latest) et télécharge le fichier `ZID-Installation-….exe`.
-2. Ouvre le fichier.
-3. Windows peut afficher un avertissement, car l'application n'est pas signée. Clique sur **Informations complémentaires**, puis **Exécuter quand même**.
+1. Go to [**Releases**](../../releases/latest) and download `ZID-Installation-….exe`.
+2. Open the file.
+3. Windows may show a warning because the app isn't signed. Click **More info**, then **Run anyway**.
 
-Ensuite, quand une nouvelle version sort, un bouton **Mise à jour** apparaît dans ZID avec ses nouveautés. Rien ne s'installe sans ton clic.
+When a new version comes out, an **Update** button appears in ZID with what's new. Nothing is installed unless you click.
 
-## Tes données
+## Your data
 
-Tes tâches, tes notes et tes réglages restent sur ton PC. Pas de compte, pas de publicité, pas de suivi.
+Your tasks, notes and settings stay on your PC. No account, no ads, no tracking.
 
-ZID utilise Internet seulement pour :
+ZID uses the Internet only to:
 
-- demander à GitHub s'il existe une nouvelle version, et la télécharger si tu cliques ;
-- le module Prières, si tu l'actives : trouver ta ville et les mosquées proches (OpenStreetMap), et télécharger la voix de l'adhan.
+- ask GitHub whether there is a new version, and download it if you click;
+- run the Prayers module, if you turn it on: find your city and nearby mosques (OpenStreetMap), and download the adhan voice.
 
-## Pour les développeurs
+## For developers
 
-Il faut [Node.js](https://nodejs.org) 22 ou plus récent.
+You need [Node.js](https://nodejs.org) 22 or later.
 
 ```
 npm install
-npm start       # lancer l'application
-npm test        # lancer les tests
-npm run dist    # créer l'installateur Windows
+npm start       # run the app
+npm test        # run the tests
+npm run dist    # build the Windows installer
 ```
 
-ZID est fait avec Electron et du JavaScript simple, sans framework. La logique est dans `src/core/`, les écrans dans `src/renderer/`.
+ZID is built with Electron and plain JavaScript, no framework. The logic is in `src/core/`, the screens in `src/renderer/`. Code comments are in French.
 
-Une idée ou un problème ? Ouvre une [issue](../../issues).
+An idea or a problem? Open an [issue](../../issues).
 
-## Sources et licences
+## Sources and licences
 
-- Le code est sous licence [MIT](LICENSE).
-- Mmi Lhaja (images, voix) et le logo font partie de l'identité de ZID et ne sont pas couverts par la licence MIT. Images créées avec Gemini, voix créée avec ElevenLabs.
-- Douaas : Hisn al-Muslim et le Coran. Le sens en français et en anglais est une aide, pas une traduction officielle.
-- Horaires de prière : [adhan-js](https://github.com/batoulapps/adhan-js) (MIT)
-- Voix de l'adhan : elles viennent du projet GitHub [abodehq/Athan-MP3](https://github.com/abodehq/Athan-MP3). Merci à lui. ZID les télécharge à la demande.
-- Lieux : © les contributeurs d'OpenStreetMap
-- Icônes : Lucide (ISC). Police : Inter (OFL).
+- The code is under the [MIT](LICENSE) licence.
+- Mmi Lhaja (images, voice) and the logo are part of ZID's identity and are not covered by the MIT licence. Images made with Gemini, voice made with ElevenLabs.
+- Duas: Hisn al-Muslim and the Quran. The French and English meanings are a help, not an official translation.
+- Prayer times: [adhan-js](https://github.com/batoulapps/adhan-js) (MIT)
+- Adhan voices: they come from the GitHub project [abodehq/Athan-MP3](https://github.com/abodehq/Athan-MP3), with thanks. ZID downloads them on demand.
+- Places: © OpenStreetMap contributors
+- Icons: Lucide (ISC). Font: Inter (OFL).
