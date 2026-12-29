@@ -1,8 +1,8 @@
-![ZID: move forward every day with Mmi Lhaja](docs/en/banner.webp)
+![ZID: the Moroccan grandma who organizes your day](docs/en/banner.webp)
 
 <p align="center"><b><a href="../../releases/latest">Download for Windows</a></b> &nbsp;·&nbsp; <a href="README.fr.md">Lire en français</a></p>
 
-"ZID" means "keep going" in Darija, Moroccan Arabic. **Mmi Lhaja**, a little Moroccan grandma, tells you what to do now, reminds you, and congratulates you out loud when your day is done. She can be gentle, teasing or strict. You choose.
+"ZID" means "keep going" in Darija, Moroccan Arabic. **Mmi Lhaja** tells you what to do now, reminds you, and congratulates you out loud when your day is done. She can be gentle, teasing or strict. You choose.
 
 ![The Today screen, with Mmi Lhaja](docs/en/today.webp)
 
