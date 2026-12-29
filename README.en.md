@@ -74,6 +74,6 @@ An idea or a problem? Open an [issue](../../issues).
 - Mmi Lhaja (images, voice) and the logo are part of ZID's identity and are not covered by the MIT licence. Images made with Gemini, voice made with ElevenLabs.
 - Duas: Hisn al-Muslim and the Quran. The French and English meanings are a help, not an official translation.
 - Prayer times: [adhan-js](https://github.com/batoulapps/adhan-js) (MIT)
-- Adhan voices: [Athan-MP3](https://github.com/abodehq/Athan-MP3), downloaded on demand, not included
+- Adhan voices: they come from the GitHub project [abodehq/Athan-MP3](https://github.com/abodehq/Athan-MP3), with thanks. ZID downloads them on demand.
 - Places: © OpenStreetMap contributors
 - Icons: Lucide (ISC). Font: Inter (OFL).

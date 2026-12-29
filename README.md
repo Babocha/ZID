@@ -74,6 +74,6 @@ Une idée ou un problème ? Ouvre une [issue](../../issues).
 - Mmi Lhaja (images, voix) et le logo font partie de l'identité de ZID et ne sont pas couverts par la licence MIT. Images créées avec Gemini, voix créée avec ElevenLabs.
 - Douaas : Hisn al-Muslim et le Coran. Le sens en français et en anglais est une aide, pas une traduction officielle.
 - Horaires de prière : [adhan-js](https://github.com/batoulapps/adhan-js) (MIT)
-- Voix de l'adhan : [Athan-MP3](https://github.com/abodehq/Athan-MP3), téléchargées à la demande, non incluses
+- Voix de l'adhan : elles viennent du projet GitHub [abodehq/Athan-MP3](https://github.com/abodehq/Athan-MP3). Merci à lui. ZID les télécharge à la demande.
 - Lieux : © les contributeurs d'OpenStreetMap
 - Icônes : Lucide (ISC). Police : Inter (OFL).

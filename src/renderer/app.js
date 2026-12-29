@@ -1180,7 +1180,7 @@ function viewPrayers() {
           ${seg('pr-before', [['0', tr('Non')], ['10', '10 min'], ['15', '15 min']], String(p.before))}</div>
         <div class="set-row"><div class="grow"><div>${tr("Carte sur Aujourd'hui")}</div><div>${tr("Les horaires du jour en haut de l'écran Aujourd'hui.")}</div></div>${sw('pr-card', p.card)}</div>
       </div>
-      <p class="muted small pr-note">${tr('Horaires calculés avec adhan-js. Voix : projet Athan-MP3 (GitHub).')}</p>`;
+      <p class="muted small pr-note">${tr('Horaires calculés avec adhan-js. Voix de l’adhan : {0} sur GitHub.', '<a href="https://github.com/abodehq/Athan-MP3" target="_blank">abodehq/Athan-MP3</a>')}</p>`;
 }
 
 /* ---------- Adhan : lecture ---------- */

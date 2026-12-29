@@ -774,3 +774,4 @@ body:has(.tour) .haja > .haja-img { visibility: hidden; }
 .news li::marker { color: var(--accent-text); }
 #update-foot { flex-wrap: nowrap; }
 #update-foot .btn { flex: none; white-space: nowrap; }
+.pr-note a { color: var(--accent-text); }
