@@ -1,0 +1,26 @@
+# Publier une version : GitHub lance les tests, crée l'installateur Windows et le met dans Releases.
+# Il suffit d'envoyer une étiquette, par exemple v1.3.0 (la même version que dans package.json).
+name: Publier une version
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - name: La version correspond à l'étiquette
+        shell: bash
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+      - run: npm ci
+      - run: npm test
+      - run: node tools/nouveautes.js
+      - run: npx electron-builder --win nsis --x64 --publish always
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

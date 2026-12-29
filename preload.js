@@ -1,0 +1,32 @@
+// Pont sécurisé entre la fenêtre et le programme principal.
+const { contextBridge, ipcRenderer } = require('electron');
+
+contextBridge.exposeInMainWorld('api', {
+  getState: () => ipcRenderer.invoke('state:get'),
+  saveState: (state) => ipcRenderer.invoke('state:save', state),
+  getInfo: () => ipcRenderer.invoke('app:info'),
+  getUpdate: () => ipcRenderer.invoke('update:get'),
+  checkUpdate: () => ipcRenderer.invoke('update:check'),
+  installUpdate: () => ipcRenderer.invoke('update:install'),
+  onUpdate: (cb) => ipcRenderer.on('update:changed', (_e, u) => cb(u)),
+  setTheme: (mode) => ipcRenderer.invoke('app:theme', mode),
+  setAutostart: (on) => ipcRenderer.invoke('app:autostart', on),
+  testNotification: () => ipcRenderer.invoke('app:test-notification'),
+  exportData: () => ipcRenderer.invoke('data:export'),
+  importData: () => ipcRenderer.invoke('data:import'),
+  openDataFolder: () => ipcRenderer.invoke('data:open-folder'),
+  cancelShutdown: () => ipcRenderer.invoke('shutdown:cancel'),
+  onShutdown: (cb) => ipcRenderer.on('shutdown:changed', (_e, sd) => cb(sd)),
+  locate: () => ipcRenderer.invoke('prayer:locate'),
+  geocode: (q) => ipcRenderer.invoke('prayer:geocode', q),
+  findMosques: (lat, lon) => ipcRenderer.invoke('prayer:mosques', lat, lon),
+  adhanEnsure: (file) => ipcRenderer.invoke('adhan:ensure', file),
+  adhanData: (file) => ipcRenderer.invoke('adhan:data', file),
+  adhanPlaying: (on) => ipcRenderer.send('adhan:playing', !!on),
+  onAdhanPlay: (cb) => ipcRenderer.on('adhan:play', (_e, a) => cb(a)),
+  onAdhanStop: (cb) => ipcRenderer.on('adhan:stop', () => cb()),
+  onNavigate: (cb) => ipcRenderer.on('navigate', (_e, view) => cb(view)),
+  onStateReplaced: (cb) => ipcRenderer.on('state:replaced', (_e, s) => cb(s)),
+  onWake: (cb) => ipcRenderer.on('wake', () => cb()),
+  onNoteChanged: (cb) => ipcRenderer.on('note:changed', (_e, n) => cb(n)),
+});

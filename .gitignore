@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/release-notes.md
+# Notes de travail, pas pour le public
+CLAUDE.md
+.claude/
+*.log

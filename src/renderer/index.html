@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; script-src 'self'">
+  <title>ZID</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <nav class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-dot"></span>ZID</div>
+      <button class="nav-item" data-act="nav" data-view="today"><span data-icon="sun"></span><span data-t="Aujourd'hui">Aujourd'hui</span></button>
+      <button class="nav-item" data-act="nav" data-view="week" data-group="week calendar routine"><span data-icon="calendar"></span><span data-t="Planning">Planning</span></button>
+      <button class="nav-item" data-act="nav" data-view="challenges"><span data-icon="target"></span><span data-t="Défis">Défis</span></button>
+      <button class="nav-item" data-act="nav" data-view="progress" data-group="progress weight"><span data-icon="chart"></span><span data-t="Progression">Progression</span></button>
+      <button class="nav-item" data-act="nav" data-view="notes"><span data-icon="note"></span><span data-t="Notes">Notes</span></button>
+      <button class="nav-item" data-act="nav" data-view="prayers" data-module="prayers"><span data-icon="sunrise"></span><span data-t="Prières">Prières</span></button>
+      <button class="nav-item" data-act="nav" data-view="giving" data-module="giving"><span data-icon="heart"></span><span data-t="Sadaqa et épargne">Sadaqa et épargne</span></button>
+      <div class="nav-spacer"></div>
+      <button class="nav-item update" id="update-btn" data-act="update-open" hidden></button>
+      <button class="nav-item" data-act="nav" data-view="settings" data-group="settings shutdown"><span data-icon="settings"></span><span data-t="Réglages">Réglages</span></button>
+    </nav>
+    <main class="main">
+      <div class="drag-bar"></div>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <div id="sheet-root"></div>
+  <div id="welcome-root"></div>
+  <div id="toast" class="toast"></div>
+  <script src="../core/en.js"></script>
+  <script src="../core/i18n.js"></script>
+  <script src="../core/nouveautes.js"></script>
+  <script src="../core/plan.js"></script>
+  <script src="../core/giving.js"></script>
+  <script src="../core/notes.js"></script>
+  <script src="../core/duaa.js"></script>
+  <script src="../core/haja.js"></script>
+  <script src="../core/shutdown.js"></script>
+  <script src="../vendor/adhan.js"></script>
+  <script src="../core/prayer.js"></script>
+  <script src="icons.js"></script>
+  <script src="welcome.js"></script>
+  <script src="fete.js"></script>
+  <script src="giving.js"></script>
+  <script src="app.js"></script>
+  <script src="update.js"></script>
+</body>
+</html>

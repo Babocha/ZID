@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self'">
+  <title>Note</title>
+  <link rel="stylesheet" href="sticky.css">
+</head>
+<body>
+  <div class="bar">
+    <button class="b" id="new" title="Nouvelle note sur le bureau" data-t-title="Nouvelle note sur le bureau"><span data-icon="plus"></span></button>
+    <button class="b" id="fbullet" data-fmt="bullet" title="Liste à puces" data-t-title="Liste à puces"><span data-icon="list"></span></button>
+    <button class="b" id="ftodo" data-fmt="todo" title="Cases à cocher" data-t-title="Cases à cocher"><span data-icon="checks"></span></button>
+    <div class="drag"></div>
+    <button class="b" id="color" title="Couleur" data-t-title="Couleur"><span data-icon="palette"></span></button>
+    <button class="b" id="top" title="Toujours au-dessus des autres fenêtres" data-t-title="Toujours au-dessus des autres fenêtres"><span data-icon="layers"></span></button>
+    <button class="b" id="open" title="Ouvrir dans ZID" data-t-title="Ouvrir dans ZID"><span data-icon="open"></span></button>
+    <button class="b" id="close" title="Retirer du bureau (la note reste dans l'appli)" data-t-title="Retirer du bureau (la note reste dans l'appli)"><span data-icon="x"></span></button>
+  </div>
+  <div class="colors" id="colors" hidden></div>
+  <input id="title" placeholder="Titre" data-t-ph="Titre" spellcheck="true">
+  <div id="view" title="Clique pour écrire" data-t-title="Clique pour écrire"></div>
+  <textarea id="body" hidden placeholder="Écris ici…" data-t-ph="Écris ici…"></textarea>
+  <script src="../core/en.js"></script>
+  <script src="../core/i18n.js"></script>
+  <script src="../core/notes.js"></script>
+  <script src="icons.js"></script>
+  <script src="sticky.js"></script>
+</body>
+</html>
