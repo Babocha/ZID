@@ -21,6 +21,10 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: node tools/nouveautes.js
-      - run: npx electron-builder --win nsis --x64 --publish always
+      - run: npx electron-builder --win nsis --x64 --publish never
+      # Tout est envoyé d'un coup : la version n'est visible qu'une fois complète, et jamais en double
+      - name: Mettre dans Releases
+        shell: bash
+        run: gh release create "$GITHUB_REF_NAME" dist/ZID-Installation-*.exe dist/ZID-Installation-*.exe.blockmap dist/latest.yml --verify-tag --title "ZID ${GITHUB_REF_NAME#v}" --notes-file build/release-notes.md
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
