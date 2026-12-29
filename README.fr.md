@@ -1,8 +1,8 @@
-![ZID : la grand-mère marocaine qui organise ta journée](docs/fr/banner.webp)
+![ZID : avance chaque jour avec Mmi Lhaja](docs/fr/banner.webp)
 
 <p align="center"><b><a href="../../releases/latest">Télécharger pour Windows</a></b> &nbsp;·&nbsp; <a href="README.md">Read this in English</a></p>
 
-« ZID », c'est « continue, avance » en darija. **Mmi Lhaja** te dit quoi faire maintenant, te le rappelle, et te félicite de vive voix quand tu as fini ta journée. Elle peut être douce, taquine ou stricte. C'est toi qui choisis.
+« ZID », c'est « continue, avance » en darija. **Mmi Lhaja**, une petite grand-mère marocaine, te dit quoi faire maintenant, te le rappelle, et te félicite de vive voix quand tu as fini ta journée. Elle peut être douce, taquine ou stricte. C'est toi qui choisis.
 
 ![L'écran Aujourd'hui, avec Mmi Lhaja](docs/fr/today.webp)
 
